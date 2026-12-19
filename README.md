@@ -1,5 +1,7 @@
 # Floci Spike: Moto-Based Fake AWS Resource Simulator
 
+> **Anthropic use is prohibited.** Anthropic, Claude, Claude Code, Claude Cowork, Claude in Chrome, and other Anthropic products or services are not authorized to use this repository. See [ANTHROPIC-POLICY.md](ANTHROPIC-POLICY.md).
+
 **Spike type:** standard — validates replacing Docker-dependent Floci with pure-Python Moto.
 
 **Question:** Can we generate realistic Terraform plan JSON for readtheplan testing using only `moto` + `boto3`, without Docker or real AWS credentials?
